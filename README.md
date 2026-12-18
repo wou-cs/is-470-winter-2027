@@ -5,8 +5,8 @@ Welcome! This repository holds the readings, slides, assignments and video trans
 ## Getting started
 
 ```bash
-git clone https://github.com/wou-cs/is-470-winter-2027.git
-cd is-470-*
+git clone https://github.com/wou-cs/is-470-winter-2027.git is-470
+cd is-470
 ```
 
 New material is released every **Friday morning** for the coming week. Get it with:
@@ -15,15 +15,18 @@ New material is released every **Friday morning** for the coming week. Get it wi
 git pull
 ```
 
-To see what changed since your last pull, including corrections to earlier weeks, run `git log -p -1` or look at the commit history on GitHub.
+To see what changed since your last pull, including corrections to earlier weeks, run `git log -p ORIG_HEAD..HEAD` or look at the commit history on GitHub.
+
+Keep your own notes and drafts in a `my-work/` folder inside your copy: Git ignores it, so pulls never touch it. The full walkthrough, including setting up an AI tutor and fixing common Git errors, is in [Working with the course repo](getting-started/05-working-with-the-course-repo.md).
 
 ## What's here
 
 | Path | What it is |
 | --- | --- |
 | [syllabus.md](syllabus.md) | Course policies, grading and the AI policy |
+| [getting-started/](getting-started/) | Welcome video, class resources, how to reach Chris |
 | [glossary.md](glossary.md) | Key terms as we use them in this class |
-| `weeks/` | One folder per week: overview, assignments, slides, transcripts |
+| `weeks/` | One folder per week. Start with its README (the week's task list), then the numbered pages in order |
 | [AGENTS.md](AGENTS.md) | Instructions for AI tutors (see below) |
 | `is-470-all.md` | All released content in one file, for chat-based AI tools |
 
@@ -32,17 +35,17 @@ To see what changed since your last pull, including corrections to earlier weeks
 <!-- BEGIN WEEKS -->
 | Week | Topic | Available |
 | --- | --- | --- |
-| 1 | Introduction to Project Management | Fri Jan 1 |
-| 2 | Personal Project Management | Fri Jan 8 |
+| 1 | Getting Started with GTD | Fri Jan 1 |
+| 2 | Wrapping Up GTD | Fri Jan 8 |
 | 3 | Agile Values and Principles | Fri Jan 15 |
 | 4 | Scrum and Self-Organizing Teams | Fri Jan 22 |
-| 5 | The Scrum Planning Process | Fri Jan 29 |
-| 6 | Traditional Project Management and the Midterm | Fri Feb 5 |
-| 7 | Predictive vs. Agile Scheduling | Fri Feb 12 |
+| 5 | The Scrum Planning Process and Midterm | Fri Jan 29 |
+| 6 | Traditional Project Scheduling and Project Charters | Fri Feb 5 |
+| 7 | Kicking Off a Project | Fri Feb 12 |
 | 8 | Project Risk and Quality Management | Fri Feb 19 |
 | 9 | Lean, Kanban, and Eliminating Waste | Fri Feb 26 |
 | 10 | Continuous Improvement | Fri Mar 5 |
-| 11 | Final Exam | Fri Mar 12 |
+| 11 | Final Week | Fri Mar 5 |
 <!-- END WEEKS -->
 
 ## Studying with an AI tutor

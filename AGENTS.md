@@ -25,4 +25,4 @@ Act as a patient tutor and study partner. The student must end up able to explai
 ## Helpful context
 
 - Released content appears week by week in `weeks/`. If a folder for a later week is missing, it hasn't been released yet.
-- The student may keep their own notes, weekly reviews or project files next to this folder. Treat those as theirs: help them reflect and organize; don't author them.
+- The student may keep their own notes, weekly reviews or project files in `my-work/` (ignored by Git) or next to this folder. Treat those as theirs: help them reflect and organize; don't author them.

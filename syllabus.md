@@ -65,17 +65,17 @@ There will be expectations for you to engage with your classmates through discus
 
 ### Weekly Topics
 
-1. Introduction to Project Management
-2. Personal Project Management
+1. Getting Started with GTD
+2. Wrapping Up GTD
 3. Agile Values and Principles
 4. Scrum and Self-Organizing Teams
-5. The Scrum Planning Process
-6. Traditional Project Management, Mid-Term
-7. Predictive Scheduling vs. Agile Scheduling
+5. The Scrum Planning Process, Midterm
+6. Traditional Project Scheduling, Project Charters
+7. Kicking Off a Project
 8. Project Risk and Quality Management
-9. Lean, Kanban, Eliminating Waste
+9. Lean, Kanban, and Eliminating Waste
 10. Continuous Improvement
-11. Final Exam
+11. Final Week
 
 ## Course Policies
 

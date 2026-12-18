@@ -13,8 +13,8 @@ Welcome! This repository holds the readings, slides, assignments and video trans
 ## Getting started
 
 ```bash
-git clone https://github.com/wou-cs/is-470-winter-2027.git
-cd is-470-*
+git clone https://github.com/wou-cs/is-470-winter-2027.git is-470
+cd is-470
 ```
 
 New material is released every **Friday morning** for the coming week. Get it with:
@@ -23,15 +23,18 @@ New material is released every **Friday morning** for the coming week. Get it wi
 git pull
 ```
 
-To see what changed since your last pull, including corrections to earlier weeks, run `git log -p -1` or look at the commit history on GitHub.
+To see what changed since your last pull, including corrections to earlier weeks, run `git log -p ORIG_HEAD..HEAD` or look at the commit history on GitHub.
+
+Keep your own notes and drafts in a `my-work/` folder inside your copy: Git ignores it, so pulls never touch it. The full walkthrough, including setting up an AI tutor and fixing common Git errors, is in [Working with the course repo](getting-started/05-working-with-the-course-repo.md).
 
 ## What's here
 
 | Path | What it is |
 | --- | --- |
 | [syllabus.md](syllabus.md) | Course policies, grading and the AI policy |
+| [getting-started/](getting-started/) | Welcome video, class resources, how to reach Chris |
 | [glossary.md](glossary.md) | Key terms as we use them in this class |
-| `weeks/` | One folder per week: overview, assignments, slides, transcripts |
+| `weeks/` | One folder per week. Start with its README (the week's task list), then the numbered pages in order |
 | [AGENTS.md](AGENTS.md) | Instructions for AI tutors (see below) |
 | `is-470-all.md` | All released content in one file, for chat-based AI tools |
 
@@ -40,17 +43,17 @@ To see what changed since your last pull, including corrections to earlier weeks
 <!-- BEGIN WEEKS -->
 | Week | Topic | Available |
 | --- | --- | --- |
-| 1 | Introduction to Project Management | Fri Jan 1 |
-| 2 | Personal Project Management | Fri Jan 8 |
+| 1 | Getting Started with GTD | Fri Jan 1 |
+| 2 | Wrapping Up GTD | Fri Jan 8 |
 | 3 | Agile Values and Principles | Fri Jan 15 |
 | 4 | Scrum and Self-Organizing Teams | Fri Jan 22 |
-| 5 | The Scrum Planning Process | Fri Jan 29 |
-| 6 | Traditional Project Management and the Midterm | Fri Feb 5 |
-| 7 | Predictive vs. Agile Scheduling | Fri Feb 12 |
+| 5 | The Scrum Planning Process and Midterm | Fri Jan 29 |
+| 6 | Traditional Project Scheduling and Project Charters | Fri Feb 5 |
+| 7 | Kicking Off a Project | Fri Feb 12 |
 | 8 | Project Risk and Quality Management | Fri Feb 19 |
 | 9 | Lean, Kanban, and Eliminating Waste | Fri Feb 26 |
 | 10 | Continuous Improvement | Fri Mar 5 |
-| 11 | Final Exam | Fri Mar 12 |
+| 11 | Final Week | Fri Mar 5 |
 <!-- END WEEKS -->
 
 ## Studying with an AI tutor
@@ -142,17 +145,17 @@ There will be expectations for you to engage with your classmates through discus
 
 ### Weekly Topics
 
-1. Introduction to Project Management
-2. Personal Project Management
+1. Getting Started with GTD
+2. Wrapping Up GTD
 3. Agile Values and Principles
 4. Scrum and Self-Organizing Teams
-5. The Scrum Planning Process
-6. Traditional Project Management, Mid-Term
-7. Predictive Scheduling vs. Agile Scheduling
+5. The Scrum Planning Process, Midterm
+6. Traditional Project Scheduling, Project Charters
+7. Kicking Off a Project
 8. Project Risk and Quality Management
-9. Lean, Kanban, Eliminating Waste
+9. Lean, Kanban, and Eliminating Waste
 10. Continuous Improvement
-11. Final Exam
+11. Final Week
 
 ## Course Policies
 
@@ -260,27 +263,27 @@ Key terms as we use them in IS 470. Week numbers point to where each term is int
 
 | Term | Meaning | Week |
 | --- | --- | --- |
-| **Next action** | The very next physical, visible step that moves a project forward (GTD). | 2 |
+| **Next action** | The very next physical, visible step that moves a project forward (GTD). | 1 |
 | **Weekly review** | A regular GTD session to get clear, get current and get creative about all your commitments. | 2 |
 | **Natural planning model** | GTD's five planning steps: purpose, vision, brainstorming, organizing, next actions. | 2 |
 | **Agile Manifesto** | The 2001 statement of four values and twelve principles behind agile methods. | 3 |
-| **User story** | A short description of a feature from a user's point of view: *As a … I want … so that …* | 3 |
+| **User story** | A short description of a feature from a user's point of view: *As a … I want … so that …* | 5 |
 | **Product backlog** | The ordered list of everything that might be done on a product, owned by the product owner. | 4 |
 | **Product owner** | The person accountable for maximizing the value of the product and ordering the backlog. | 4 |
 | **Scrum Master** | The person accountable for the team's effectiveness and its use of Scrum. | 4 |
 | **Sprint** | A fixed-length timebox (one week in this course sequence) in which the team produces a usable increment. | 4 |
 | **Story points** | A relative estimate of the effort and complexity of a backlog item. | 5 |
-| **Burndown chart** | A chart of remaining work over time. | 5 |
-| **Definition of Done** | The shared, explicit quality bar an increment must meet to count as done. | 5 |
+| **Burndown chart** | A chart of remaining work over time. | 6 |
+| **Definition of Done** | The shared, explicit quality bar an increment must meet to count as done. | 8 |
 | **Project charter** | A short document that authorizes a project and records its purpose, scope, stakeholders and success criteria. | 6 |
-| **Work breakdown structure (WBS)** | A hierarchical breakdown of a project's deliverables into manageable pieces. | 7 |
+| **Work breakdown structure (WBS)** | A hierarchical breakdown of a project's deliverables into manageable pieces. | 6 |
 | **Critical path** | The longest chain of dependent tasks; it sets the shortest possible project duration. | 7 |
 | **Risk register** | A list of identified risks with probability, impact and mitigation. | 8 |
 | **Kanban** | A flow-based method that visualizes work and limits work in progress. | 9 |
 | **WIP limit** | A cap on how many items may be in a stage of work at once. | 9 |
 | **Waste (muda)** | Any activity that consumes resources without adding value for the customer (Lean). | 9 |
 | **Kaizen** | Continuous, incremental improvement. | 10 |
-| **Retrospective** | A team meeting to inspect how the last iteration went and decide what to change. | 10 |
+| **Retrospective** | A team meeting to inspect how the last iteration went and decide what to change. | 4 |
 
 
 ---
@@ -314,7 +317,7 @@ Act as a patient tutor and study partner. The student must end up able to explai
 ## Helpful context
 
 - Released content appears week by week in `weeks/`. If a folder for a later week is missing, it hasn't been released yet.
-- The student may keep their own notes, weekly reviews or project files next to this folder. Treat those as theirs: help them reflect and organize; don't author them.
+- The student may keep their own notes, weekly reviews or project files in `my-work/` (ignored by Git) or next to this folder. Treat those as theirs: help them reflect and organize; don't author them.
 
 
 ---
