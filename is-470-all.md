@@ -25,7 +25,7 @@ git pull
 
 To see what changed since your last pull, including corrections to earlier weeks, run `git log -p ORIG_HEAD..HEAD` or look at the commit history on GitHub.
 
-Keep your own notes and drafts in a `my-work/` folder inside your copy: Git ignores it, so pulls never touch it. The full walkthrough, including setting up an AI tutor and fixing common Git errors, is in [Working with the course repo](getting-started/05-working-with-the-course-repo.md).
+Keep your own notes and drafts in a `my-work/` folder inside your copy: Git ignores it, so pulls never touch it. The full walkthrough, including setting up an AI tutor and fixing common Git errors, is in [Working with the course repo](getting-started/06-working-with-the-course-repo.md).
 
 ## What's here
 
