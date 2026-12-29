@@ -42,9 +42,9 @@ Keep your own notes and drafts in a `my-work/` folder inside your copy: Git igno
 | 5 | The Scrum Planning Process and Midterm | Fri Jan 29 |
 | 6 | Traditional Project Scheduling and Project Charters | Fri Feb 5 |
 | 7 | Kicking Off a Project | Fri Feb 12 |
-| 8 | Project Risk and Quality Management | Fri Feb 19 |
-| 9 | Lean, Kanban, and Eliminating Waste | Fri Feb 26 |
-| 10 | Continuous Improvement | Fri Mar 5 |
+| 8 | Project Management in the Age of AI | Fri Feb 19 |
+| 9 | New Thinking about Agile and AI | Fri Feb 26 |
+| 10 | Project Team Collaboration | Fri Mar 5 |
 | 11 | Final Week | Fri Mar 5 |
 <!-- END WEEKS -->
 
