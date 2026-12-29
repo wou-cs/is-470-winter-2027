@@ -72,9 +72,9 @@ There will be expectations for you to engage with your classmates through discus
 5. The Scrum Planning Process, Midterm
 6. Traditional Project Scheduling, Project Charters
 7. Kicking Off a Project
-8. Project Risk and Quality Management
-9. Lean, Kanban, and Eliminating Waste
-10. Continuous Improvement
+8. Project Management in the Age of AI
+9. New Thinking about Agile and AI
+10. Project Team Collaboration
 11. Final Week
 
 ## Course Policies
@@ -95,11 +95,11 @@ To address evolving circumstances, we may adjust this syllabus or the class sche
 
 ## Generative AI Usage Policy
 
-Generative AI tools (such as ChatGPT, GitHub Copilot, Claude, and similar) are permitted in this course as **learning aids**, not as shortcuts that replace your own understanding.
+Generative AI tools (such as ChatGPT, Gemini, Claude, and similar) are permitted in this course as **learning aids**, not as shortcuts that replace your own understanding.
 
 ### Guiding Principle
 
-The goal of IS-470 is for *you* to develop proficiency in project management concepts, methodologies, and practices. AI can help you learn faster—but only if you remain the one doing the learning. If you use AI to generate work you don't understand, you undermine your own preparation for your career.
+The goal of IS-470 is for *you* to develop proficiency in project management concepts, methodologies, and practices. AI can help you learn faster—but only if you remain the one doing the learning. If you use AI to generate work you don't understand, you undermine your own preparation for your career. That said, I wholeheartedly encourage you to engage with AI throughout the course as a learning partner. 
 
 ### Permitted Uses
 
@@ -107,6 +107,7 @@ The goal of IS-470 is for *you* to develop proficiency in project management con
 - **Brainstorming:** Exploring approaches to a problem before you start working
 - **Research assistance:** Using AI to help understand industry practices or find relevant resources
 - **Review:** Asking AI to critique work you've already created
+- **Exploring Course Materials:** This course is exported as a git repo with content in plain text, making it easy for AI exploration of the course.
 
 ### Prohibited Uses
 

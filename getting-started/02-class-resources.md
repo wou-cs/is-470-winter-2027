@@ -4,9 +4,9 @@
 
 The first place to start is to read the syllabus (in Canvas). You should check back and re-read the opening page or two during the first few weeks of the class. I also created a video walk-through:
 
-[The Seth Godin article references in the video](https://seths.blog/2023/06/project-management/).
+▶ Video: [screencast by Chris Brooks](https://go.screenpal.com/watch/cOlUbOnzVjH) (ScreenPal) · [Transcript](transcripts/syllabus-walkthrough.md)
 
-▶ Video: video (watch in Canvas). [Transcript](transcripts/video.md)
+A great take on modern project management in this [Seth Godin article](https://seths.blog/2023/06/project-management/).
 
 ### Environment requirements
 
