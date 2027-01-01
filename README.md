@@ -35,7 +35,7 @@ Keep your own notes and drafts in a `my-work/` folder inside your copy: Git igno
 <!-- BEGIN WEEKS -->
 | Week | Topic | Available |
 | --- | --- | --- |
-| 1 | Getting Started with GTD | Fri Jan 1 |
+| 1 | [Getting Started with GTD](weeks/01-getting-started-with-gtd/) | Fri Jan 1 |
 | 2 | Wrapping Up GTD | Fri Jan 8 |
 | 3 | Agile Values and Principles | Fri Jan 15 |
 | 4 | Scrum and Self-Organizing Teams | Fri Jan 22 |

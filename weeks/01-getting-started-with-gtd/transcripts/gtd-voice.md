@@ -1,0 +1,15 @@
+# Transcript: GTD Voice
+
+> Video by Chris Brooks: <https://www.youtube.com/watch?v=DtFGllV7n_E>. Transcribed locally with Whisper (large-v3-turbo); not hand-edited.
+
+I'd like to start this session off with a question. Do you often have a voice in your head reminding you about the things you need to do? Or do you struggle finding the right work to do at a given time? Or maybe you can't find the focus to complete the work that you know is important.
+
+Now, my goal here is not to provide some kind of enlightenment that's going to solve all of your work and productivity problems. But I think if we start from the ground up with some tools, I think you can find that you do start to free up your time and attention for the important work and feel like you're better at managing your commitments and better at getting the things done that you think are most important. Time and personal attention are finite resources. And when we talk about subjects like personal productivity or time management, what we really mean is how will you allocate your time and attention to live your life the way you want to live it?
+
+There's an element of strategy in this conversation. What is your purpose in life? What are your core values? Where do you see yourself in 5 or 25 years? But we're not going to delve into that quite yet. I do encourage you to consider those questions once you have a grasp on the day-to-day tactical items. The truth is, top-down, from strategy down to tactics, doesn't work for most people. The problem is that our brains have a hard time thinking about big-picture things when they're distracted by the mundane.
+
+And the biggest distraction creators in our brains are open loops, ill-defined commitments and tasks. The core tactic we will work on is getting these open loops out of your brain and into a trusted system.
+
+Now, I believe, and others believe, that most of the stress that people experience comes from inappropriately managed commitments that they make or accept. And our brain simply is not a great place to track these commitments. When we focus on the mundane, and by that I mean learning to get stuff out of your brain and into a trusted system, and then deciding what you'll do, and then acting, we can find ways to unlock increased productivity and allow ourselves to focus on the most important work. Now, we run into trouble when we skip any one of these steps, or when we convolute two of them together at the same time, or when we confuse doing one for the other.
+
+For example, if you're scanning through your email inbox while you're writing a proposal, is that processing or doing? Now, integrated into this model that we're going to go into is a framework for managing commitments. If it's in your mind, your mind isn't clear. You must move this into a collection bucket. You must clarify exactly what your commitment is and decide what you will have to do in order to make progress towards fulfilling it. And finally, you must keep reminders of your actions in an organized system that you review regularly.

@@ -1,0 +1,19 @@
+# Transcript: Welcome to Week 1
+
+> Video by Chris Brooks: <https://go.screenpal.com/watch/cOlwqnnzfQt>. Captions from ScreenPal; not hand-edited.
+
+Hi class, welcome to week one of IS470. We're going to dive into this idea of personal project management, which you might also call personal productivity. You might already have a system that you use that you've intentionally developed or organically developed over time. We all have something that we use. Maybe it's just using our email inbox as a checklist of things we need to do. Maybe you carry around a notebook. But my goal here is to present to you a very specific methodology for managing your own commitments and the ...
+
+things you need to get done. And maybe even more importantly, giving you a framework for how you think about what you should do and maybe ... what you shouldn't even take on project wise. So there's going to be a few videos that I've prepared for you, one or two third party videos that ... might be helpful and a few other materials to go away with. This is all to help you get ready for your first homework, which is setting the stage for getting things ...
+
+done. And it's essentially a personal inventory that I want you to go through. I've done quite a bit of executive coaching and performance coaching for people that are in the IT and software ... industry. And this is exactly the same methodology that I use working with groups or individuals. And so these exercises are things that I've done for a while and are related to exercises that you would ... see within the Getting Things Done book by David Allen.
+
+So I just want to, I'm showing you this because I want to call out something pretty important. I'm basically asking you to do a little bit of introspection as well as some pretty difficult work I think ... for most people, which is a comprehensive inventory of all the loose ends that you have. The introspection is this first part writing down a project or situation that is most on your mind at this ... moment. And the goal here is trying to get you to think about it might be a latent project that you ...
+
+haven't really thought of as a project, but definitely something that's unresolved that you'd like to make progress on and ... then giving you a few things to do around that context. So I want you to do that and do the two subparts there. And then we're going to change gears completely and you're going to look at your, your really your whole life ... landscape. And I want you to think about what your inboxes are looking through, your entire inventory in your physical space, ...
+
+your digital space, your mental space, on your phone, all that. And I want this to be comprehensive. That's why I think it takes at least two hours. I know the first time I did this, it took me a whole day, and that was probably it was ... close to 20. It was probably about 20 years ago that I first did this sort of inventory. It takes a while. It means wandering around your your room and your living space, going through maybe folders and inboxes, like your email ...
+
+and text messages, maybe your social media accounts, your voicemail, and just gathering it all being comprehensive and not worrying ... necessarily about what you're going to do with it all, but just getting a really good inventory and then sharing ... the results of that with me. Okay, that's enough for week one. I hope you have a great start to the new year and the term. And if you need to chat with me, just go up to the top of Canvas and find information on ...
+
+how to schedule me. All right, Take care.

@@ -43,7 +43,7 @@ Keep your own notes and drafts in a `my-work/` folder inside your copy: Git igno
 <!-- BEGIN WEEKS -->
 | Week | Topic | Available |
 | --- | --- | --- |
-| 1 | Getting Started with GTD | Fri Jan 1 |
+| 1 | [Getting Started with GTD](weeks/01-getting-started-with-gtd/) | Fri Jan 1 |
 | 2 | Wrapping Up GTD | Fri Jan 8 |
 | 3 | Agile Values and Principles | Fri Jan 15 |
 | 4 | Scrum and Self-Organizing Teams | Fri Jan 22 |
@@ -347,3 +347,273 @@ as long as you give appropriate credit, link to the license, and indicate if cha
 
 **Not covered:** third-party material that is linked or embedded (videos, articles, tools, logos)
 remains under its owners' terms.
+
+
+---
+
+<!-- file: weeks/01-getting-started-with-gtd/README.md -->
+
+# Week 1: Getting Started with GTD
+
+### Learning Objectives
+
+- Learn how we will tackle *personal* project management before diving into *team* project management
+- Start building a foundation of knowledge and skills for personal project and commitment management
+- Learn about one framework for personal project management: Getting Things Done
+
+### Task List
+
+- Watch the [Week 1 Welcome video](01-welcome-to-week-1.md)
+- Watch the series of *Getting Things Done* videos for the week:
+  - Voices in your head?
+  - Let's do a brief exercise 
+  - GTD First Steps
+  - An Introduction to GTD
+  - GTD Processing Workflow
+  - (Optional) Animated book summary of *Getting Things Done*
+- Read The Five Steps of Mastering Workflow (PDF in Canvas)
+- Have a question about anything you've encountered so far? [Ask away here](../../getting-started/05-general-questions-about-the-class-and-homework.md) (I prefer this over email).
+- Complete [Homework 1: Setting the stage for "Getting Things Done"](08-homework-1-setting-the-stage-for-getting-things-done.md)
+- Complete the Week 1 Mastery Quiz (in Canvas)
+
+## In this folder
+
+- [Welcome to Week 1](01-welcome-to-week-1.md)
+
+**Introduction to GTD (videos)**
+
+- [Voices in your head?](02-voices-in-your-head.md)
+- [Let's do a brief exercise](03-let-s-do-a-brief-exercise.md)
+- [GTD First Steps](04-gtd-first-steps.md)
+- [An Introduction to GTD](05-an-introduction-to-gtd.md)
+- [Processing Workflow](06-processing-workflow.md)
+- [Animated book summary of Getting Things Done](07-animated-book-summary-of-getting-things-done.md)
+
+**Assignments**
+
+- [Homework 1: Setting the stage for "Getting Things Done"](08-homework-1-setting-the-stage-for-getting-things-done.md)
+- Week 1 Mastery Quiz (quiz in Canvas)
+
+**Additional Materials**
+
+- GTD Processing.pdf (in Canvas)
+- Mind_Sweep_Trigger_List.pdf (in Canvas)
+- GTD Five Steps.pdf (in Canvas)
+
+
+---
+
+<!-- file: weeks/01-getting-started-with-gtd/01-welcome-to-week-1.md -->
+
+# Welcome to Week 1
+
+▶ Video: [Welcome to Week 1](https://go.screenpal.com/watch/cOlwqnnzfQt) (ScreenPal, Chris Brooks) · [Transcript](transcripts/welcome-to-week-1.md)
+
+
+---
+
+<!-- file: weeks/01-getting-started-with-gtd/02-voices-in-your-head.md -->
+
+# Voices in your head?
+
+▶ Video: [01 GTD Voice](https://www.youtube.com/watch?v=DtFGllV7n_E) (Christopher Brooks, YouTube) · [Transcript](transcripts/gtd-voice.md)
+
+
+---
+
+<!-- file: weeks/01-getting-started-with-gtd/03-let-s-do-a-brief-exercise.md -->
+
+# Let's do a brief exercise
+
+▶ Video: [03 GTD Exercise](https://www.youtube.com/watch?v=OCIIHHhcPOA) (Christopher Brooks, YouTube) · [Transcript](transcripts/gtd-exercise.md)
+
+
+---
+
+<!-- file: weeks/01-getting-started-with-gtd/04-gtd-first-steps.md -->
+
+# GTD First Steps
+
+▶ Video: [04 GTD First steps](https://www.youtube.com/watch?v=_Jv7D0dJdNQ) (Christopher Brooks, YouTube) · [Transcript](transcripts/gtd-first-steps.md)
+
+
+---
+
+<!-- file: weeks/01-getting-started-with-gtd/05-an-introduction-to-gtd.md -->
+
+# An Introduction to GTD
+
+▶ Video: [05 Intro to GTD](https://www.youtube.com/watch?v=VxC8_S968RM) (Christopher Brooks, YouTube) · [Transcript](transcripts/intro-to-gtd.md)
+
+
+---
+
+<!-- file: weeks/01-getting-started-with-gtd/06-processing-workflow.md -->
+
+# Processing Workflow
+
+▶ Video: [06 Processing workflow](https://www.youtube.com/watch?v=TtjzH3XmiVE) (Christopher Brooks, YouTube) · [Transcript](transcripts/processing-workflow.md)
+
+
+---
+
+<!-- file: weeks/01-getting-started-with-gtd/07-animated-book-summary-of-getting-things-done.md -->
+
+# Animated book summary of Getting Things Done
+
+▶ Video: [Getting Things Done (GTD) by David Allen - Animated Book Summary And Review](https://www.youtube.com/watch?v=gCswMsONkwY) (Successful By Design, YouTube)
+
+
+---
+
+<!-- file: weeks/01-getting-started-with-gtd/08-homework-1-setting-the-stage-for-getting-things-done.md -->
+
+# Homework 1: Setting the stage for "Getting Things Done"
+
+**Points:** 10 · **Submit in Canvas:** file upload
+
+The purpose of this discussion is help you get started implementing a personal productivity methodology called *Getting Things Done*, hereafter referred to as GTD. For this first homework, you will be recording some personal information as you go through a series of exercises designed to help you reflect on your current situation. There are no "correct" answers to these questions, so the grading will be based on the thoroughness with which you process and answer the questions.
+
+Two resources that may be helpful for this
+
+1.  This "incompletion" trigger list (PDF in Canvas) might help you as you think through items not in your physical environment that may need attention.
+2.  This helpful GTD processing flowchart (PDF in Canvas).
+
+*You might find it helpful to copy/paste the below into your submission, then answer under each bullet point.*
+
+**Important note**: there are two different contexts for the work you are doing below. Part 1 is about a specific project or situation. This is a "drill down" into an outcome you'd like to explore and improve. Parts 2 and 3 are are about your **entire life context**, not just a single project.
+
+1.  Write down the project or situation that is most on your mind at this moment. What most bugs you, distracts you, or interests you, or in some other way consumes a large part of your conscious attention? It may be a project or problem that is really "in your face," something you are being pressed to handle, or a situation you feel you must deal with sooner rather than later.
+    1.  Now, describe, in a single written sentence, your intended successful outcome for this problem or situation. In other words, what would need to happen for you to check this project off as “done”? It could be as simple as "Finish the first draft of my resume," "Reinstall the operating system on my laptop," or "Make a shopping list for my home improvement project."
+    2.  Now write down the very next physical action required to move the situation forward. If you had nothing else to do in your life but get closure on this, what visible action would you take right now? Would you call or text someone? Write an e-mail? Take pen and paper and brainstorm about it? Surf the Web for data? Buy nails at the hardware store? What?
+2.  ***Note: this item and the next are unrelated to item 1 above and are about your entire landscape of inboxes and "stuff"***.\
+    What are your "inboxes," and where can you access them? An inbox is any physical or virtual location where potential work or tasks might show up. Examples include: your WOU email inbox, your personal email inbox, your text messaging app, your kitchen counter where mail gets dropped, etc. Be thorough and take time to write down your ideas then visit a day later after you've paid attention to how your life flows.
+3.  Spend at least 2 hours, possibly as many as 4-8 hours, and conduct a physical and mental inventory of all of your "Stuff." "Stuff" in this context are loose ends that need to be tracked in order for you to fulfill commitments you've made, succeed in work / school / life, projects you've wanted to complete, etc. Use the guidance and methodology discussed in class to complete this portion. For your submission, answer the following:
+    1.  How long did it take you to complete this exercise?
+    2.  Where did you conduct this inventory?
+    3.  What tool(s) did you use to capture your stuff?
+    4.  Include a photo or screenshot showing an example of the list of items you captured.
+
+
+---
+
+<!-- file: weeks/01-getting-started-with-gtd/transcripts/gtd-exercise.md -->
+
+# Transcript: GTD Exercise
+
+> Video by Chris Brooks: <https://www.youtube.com/watch?v=OCIIHHhcPOA>. Transcribed locally with Whisper (large-v3-turbo); not hand-edited.
+
+Now let's pause and do an exercise. We're going to do some more work on some project planning for you later, but I want to start simple. I want you to write down a single project or situation that is most on your mind at this moment.
+
+Next, I want you to write a single sentence. What is the intended outcome of this situation? How would you check this off? How would you know it's done? Last, I want you to write down the next physical action required to move this forward. okay let's not move on until you do this so please take the time I want you to write down the project or situation that's most on your mind write a single sentence what is the intended outcome of the situation and lastly write down the next physical action required to move this forward
+
+
+---
+
+<!-- file: weeks/01-getting-started-with-gtd/transcripts/gtd-first-steps.md -->
+
+# Transcript: GTD First steps
+
+> Video by Chris Brooks: <https://www.youtube.com/watch?v=_Jv7D0dJdNQ>. Transcribed locally with Whisper (large-v3-turbo); not hand-edited.
+
+Now, what you've done there is taken the first step using what we call the natural planning model, where instead of just thinking about a group of tasks or work items that you need to work on, you tie these actions to a project that has some desired outcome. And turning that on its head, when you have a project or a bigger task that's composed of many smaller tasks, it's helpful to pause and think about what does success look like? How would we get this thing done? What state would we be in if this were done, and what would that look like?
+
+And then just thinking very near term, what could I do to move this forward? Now, as you think about the physical action that you wrote down, reflect on how appropriate that really is as a next step. And if you look below, I'm going to give some examples of what I think are really good next actions and ones that probably need either further clarification or need to be broken down into smaller tasks that really comprise that bigger action.
+
+
+---
+
+<!-- file: weeks/01-getting-started-with-gtd/transcripts/gtd-voice.md -->
+
+# Transcript: GTD Voice
+
+> Video by Chris Brooks: <https://www.youtube.com/watch?v=DtFGllV7n_E>. Transcribed locally with Whisper (large-v3-turbo); not hand-edited.
+
+I'd like to start this session off with a question. Do you often have a voice in your head reminding you about the things you need to do? Or do you struggle finding the right work to do at a given time? Or maybe you can't find the focus to complete the work that you know is important.
+
+Now, my goal here is not to provide some kind of enlightenment that's going to solve all of your work and productivity problems. But I think if we start from the ground up with some tools, I think you can find that you do start to free up your time and attention for the important work and feel like you're better at managing your commitments and better at getting the things done that you think are most important. Time and personal attention are finite resources. And when we talk about subjects like personal productivity or time management, what we really mean is how will you allocate your time and attention to live your life the way you want to live it?
+
+There's an element of strategy in this conversation. What is your purpose in life? What are your core values? Where do you see yourself in 5 or 25 years? But we're not going to delve into that quite yet. I do encourage you to consider those questions once you have a grasp on the day-to-day tactical items. The truth is, top-down, from strategy down to tactics, doesn't work for most people. The problem is that our brains have a hard time thinking about big-picture things when they're distracted by the mundane.
+
+And the biggest distraction creators in our brains are open loops, ill-defined commitments and tasks. The core tactic we will work on is getting these open loops out of your brain and into a trusted system.
+
+Now, I believe, and others believe, that most of the stress that people experience comes from inappropriately managed commitments that they make or accept. And our brain simply is not a great place to track these commitments. When we focus on the mundane, and by that I mean learning to get stuff out of your brain and into a trusted system, and then deciding what you'll do, and then acting, we can find ways to unlock increased productivity and allow ourselves to focus on the most important work. Now, we run into trouble when we skip any one of these steps, or when we convolute two of them together at the same time, or when we confuse doing one for the other.
+
+For example, if you're scanning through your email inbox while you're writing a proposal, is that processing or doing? Now, integrated into this model that we're going to go into is a framework for managing commitments. If it's in your mind, your mind isn't clear. You must move this into a collection bucket. You must clarify exactly what your commitment is and decide what you will have to do in order to make progress towards fulfilling it. And finally, you must keep reminders of your actions in an organized system that you review regularly.
+
+
+---
+
+<!-- file: weeks/01-getting-started-with-gtd/transcripts/intro-to-gtd.md -->
+
+# Transcript: Intro to GTD
+
+> Video by Chris Brooks: <https://www.youtube.com/watch?v=VxC8_S968RM>. Transcribed locally with Whisper (large-v3-turbo); not hand-edited.
+
+The system that we're working on here is called Getting Things Done, and it's not my invention. You're going to see plenty of materials with this class on how to get additional learning and potentially purchase the book by David Allen. It's a book that I read about every year, and I've been an adopter of this system for well over 10 years, and I've worked with individuals and teams on a process for implementing this that I think works pretty well. But first, we need to get comfortable with some terminology.
+
+First, there are five activities of getting things done. Collecting, processing, organizing, reviewing, and doing. Let's dive into this collecting habit first. Collecting involves inboxes. This is where you dump things for later processing. This can be an almost brainless exercise, but you will need to settle on some solutions in order to get this system started and get going for the short term. Don't worry about the long-term right now or designing a perfect collection system. Part of Getting Things Done, or GTD, is the meta aspect of fine-tuning and adjusting as you go and as your situation changes.
+
+The metaphor to think of here is an inbox or a basket. You might use a physical inbox, and I have a mail slot in my home office, and you'll likely have multiple. The key here is to have as many as you need, but no more. Here are some likely candidates for you. You'll probably have an email inbox, a list manager inbox of some kind. This might be a to-do app or a tool like Evernote or OneNote, a paper notebook. You might have an electronic notebook. You might use index cards. And paper is never a bad idea, and especially as you start implementing the system, I recommend you leverage this old-school analog tool.
+
+Paper is usually the most frictionless tool to get things off your mind and quickly dump things out of your brain. It's also great for mind mapping and sketching if that helps you plan projects. Now, as you round out your inventory of collection tools and inboxes, think about the modes that you're in where you're most likely to have ideas pop into your head. For me, it is all too often when I'm driving, out for a run or in the shower. I haven't gone as far as to install a whiteboard in my shower, but for driving and running, I find Siri indispensable.
+
+The integration of the native iOS Reminders app with a more robust to-do list app means that Siri is a great collection tool. I can say things like, remind me to research modern thinking about situational leadership, and that'll go right into my system. You can also just email yourself or dump things into an Evernote journal that you check frequently. You may also have some additional inboxes that are tied and very specific to your professional environment. A very common example would be a feature or defect manager if you work in a technology team that is using an agile project management tool or maybe you use a ticketing or defect tracking system where work flows into your environment.
+
+So those may also be additional inboxes that you'll need to be concerned about.
+
+
+---
+
+<!-- file: weeks/01-getting-started-with-gtd/transcripts/processing-workflow.md -->
+
+# Transcript: Processing workflow
+
+> Video by Chris Brooks: <https://www.youtube.com/watch?v=TtjzH3XmiVE>. Transcribed locally with Whisper (large-v3-turbo); not hand-edited.
+
+Okay, let's walk through a processing workflow that can guide you through all of the possible outcomes you'll have with the various stuff that flows into these inboxes that we already talked about. The first question you want to ask when you're looking at an item, and this could be a message in your inbox, it could be a piece of paper, it could be a voicemail or a text message. Ask, what is this? Is this actionable? If it's not, if there's no action that you can take on this, then we've got three places we're going to put that.
+
+One might be trash. And trash, in the case of email, might just be moving it to an archive. If you use a service like Gmail, where you have virtually unlimited storage, the simplest thing to do sometimes is just to archive it. And if you ever need it, if you're worried about finding it, you're a quick search away from getting access to it. Second, you might put this in a someday or maybe file. I personally don't use this, and I'll talk later about why I don't do that and why I try to kind of keep that inventory clean.
+
+But you may want to use that maybe for a future project or some personal development you're thinking about doing. You can have a special filing place, which could be a folder or some similar type tag that you might use for someday maybe. And the last place is reference. And reference is where you're going to file things that aren't actionable, but you might need to refer to for a project you're working on, or you need to keep some kind of retention of information, such as a future tax return or something like that.
+
+So where does reference information go to? I'm going to go into some of the tool recommendations across all these different activities that we have that's part of getting things done. But I'll say for now that I have really just three different reference locations. The first is my Gmail archive, as I already mentioned. The second is that I do still maintain some physical files. Not many. In fact, I can keep all of our physical files for our family in about one small file container. And then lastly, I use Evernote.
+
+And there are other choices for this, such as Microsoft's OneNote. I'm a big fan of Evernote because it makes it very easy for me to tag and scan and quickly get things into my reference library, but I'm going to go into that more in a later presentation. So let's assume for now that it is actionable. Where do we go next? Well, we kind of look at this item and we say, what's the next action? Sometimes the thing we're looking at is an action. And a next action is something that is physically possible for us to do.
+
+It's not a project in and of itself. It can't be broken down into smaller pieces. It's something that's very measurable that we can just get done. If we're looking at this and it's not really a next action, we might turn this into a project. Or we might put this into a project that we already have and then think right there on the spot, How do I break this thing down into some more steps? If you're not ready or comfortable to do that, that's okay. Just make sure that you've organized this item into your project list.
+
+The next thing, if it is a next action, is we can right away say, is this going to take less than two minutes? If it is going to take less than two minutes, we can just do it. And that's a great way to be efficient in our processing and getting things done because the overhead of filing it and putting it away on another list might be greater than the work actually to get something done. A good example of this is an email that you have that just requires a quick reply. This is something that you should just do.
+
+Let's say it's not going to take less than two minutes. Well, we have two choices now. Either we're going to delegate it, which means we're going to hand it off to somebody else. This might happen on the spot, or it might move to a delegation list, such as if you have direct reports or somebody that you work with and you keep a list for that specific person, we put that on that delegate list. It might include an email that you pass on to somebody asking for the delegation. In that case, we still need to keep track of this item, but we put it in our waiting list.
+
+And I should pause here and just say when I mention a list, I'm using an abstraction there on purpose. It may not actually be a list on paper or a list in a note-taking tool. It might actually be going into a task management tool or relational database in a tool like OmniFocus. But just think for now that we have different lists that all work together to manage the system. If it's not something we're going to delegate, then we defer it. And defer it doesn't necessarily mean that it's going to go way out in the future.
+
+Defer it might mean that we just are going to come back to this when we're done with this processing work. Or it could be something that we put out into the future because it's not appropriate or not necessary to get done right now. And we're going to put this in one of two places. Either directly onto our calendar, what David Allen calls the hard landscape. or we're going to move it into our next actions list, which is a list just like I was mentioning before, like our project list, our waiting list, or our someday maybe list.
+
+So that's our processing workflow. And if you look below, you'll see that you can download a great version of this that is something that I think is handy to post near your desk or your workspace while you start to learn this workflow.
+
+
+---
+
+<!-- file: weeks/01-getting-started-with-gtd/transcripts/welcome-to-week-1.md -->
+
+# Transcript: Welcome to Week 1
+
+> Video by Chris Brooks: <https://go.screenpal.com/watch/cOlwqnnzfQt>. Captions from ScreenPal; not hand-edited.
+
+Hi class, welcome to week one of IS470. We're going to dive into this idea of personal project management, which you might also call personal productivity. You might already have a system that you use that you've intentionally developed or organically developed over time. We all have something that we use. Maybe it's just using our email inbox as a checklist of things we need to do. Maybe you carry around a notebook. But my goal here is to present to you a very specific methodology for managing your own commitments and the ...
+
+things you need to get done. And maybe even more importantly, giving you a framework for how you think about what you should do and maybe ... what you shouldn't even take on project wise. So there's going to be a few videos that I've prepared for you, one or two third party videos that ... might be helpful and a few other materials to go away with. This is all to help you get ready for your first homework, which is setting the stage for getting things ...
+
+done. And it's essentially a personal inventory that I want you to go through. I've done quite a bit of executive coaching and performance coaching for people that are in the IT and software ... industry. And this is exactly the same methodology that I use working with groups or individuals. And so these exercises are things that I've done for a while and are related to exercises that you would ... see within the Getting Things Done book by David Allen.
+
+So I just want to, I'm showing you this because I want to call out something pretty important. I'm basically asking you to do a little bit of introspection as well as some pretty difficult work I think ... for most people, which is a comprehensive inventory of all the loose ends that you have. The introspection is this first part writing down a project or situation that is most on your mind at this ... moment. And the goal here is trying to get you to think about it might be a latent project that you ...
+
+haven't really thought of as a project, but definitely something that's unresolved that you'd like to make progress on and ... then giving you a few things to do around that context. So I want you to do that and do the two subparts there. And then we're going to change gears completely and you're going to look at your, your really your whole life ... landscape. And I want you to think about what your inboxes are looking through, your entire inventory in your physical space, ...
+
+your digital space, your mental space, on your phone, all that. And I want this to be comprehensive. That's why I think it takes at least two hours. I know the first time I did this, it took me a whole day, and that was probably it was ... close to 20. It was probably about 20 years ago that I first did this sort of inventory. It takes a while. It means wandering around your your room and your living space, going through maybe folders and inboxes, like your email ...
+
+and text messages, maybe your social media accounts, your voicemail, and just gathering it all being comprehensive and not worrying ... necessarily about what you're going to do with it all, but just getting a really good inventory and then sharing ... the results of that with me. Okay, that's enough for week one. I hope you have a great start to the new year and the term. And if you need to chat with me, just go up to the top of Canvas and find information on ...
+
+how to schedule me. All right, Take care.

@@ -1,5 +1,7 @@
 # Working with the course repo
 
+▶ Video: [screencast by Chris Brooks](https://go.screenpal.com/watch/cOlUq8nzVrd) (ScreenPal) · [Transcript](transcripts/working-with-the-course-repo.md)
+
 ### Here's what I want you to do
 
 Set up a copy of the course repository on your own computer, get in the habit of pulling new material each week, and (if you want) connect an AI tutor to it.
